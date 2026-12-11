@@ -17,3 +17,9 @@ class StudentManager:
             if student.student_id == student_id:
                 return student
         return None
+    def remove_student(self, student_id: int) -> bool:
+        student = self.find_student(student_id)
+        if student:
+            self.students.remove(student)
+            return True
+        return False
