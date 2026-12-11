@@ -11,3 +11,9 @@ class StudentManager:
     def list_students(self) -> None:
         for student in self.students:
             print(student)
+
+    def find_student(self, student_id: int):
+        for student in self.students:
+            if student.student_id == student_id:
+                return student
+        return None
